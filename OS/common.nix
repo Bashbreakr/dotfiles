@@ -28,6 +28,8 @@
 
   programs.nix-ld.enable = true;
 
+  environment.localBinInPath = true;
+
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
