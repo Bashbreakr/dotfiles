@@ -1,4 +1,4 @@
-require('cord').setup {
+require("cord").setup {
     idle = {
         enable = false,
     }

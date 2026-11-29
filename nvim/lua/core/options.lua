@@ -3,24 +3,16 @@ local opt = vim.opt
 -- line numbers
 opt.number = true
 opt.relativenumber = true
+opt.signcolumn = "yes"
 
-
--- mouse
-opt.mouse = "a"
-
--- Clipboard
+-- clipboard
 opt.clipboard = "unnamedplus"
 
--- Colors
-opt.termguicolors = true
-
--- Tabs & indentation
+-- tabs & indentation
 opt.tabstop = 4
 opt.shiftwidth = 4
 opt.expandtab = true
 
--- Keep space around cursor (feels smoother)
+-- space around cursor
 opt.scrolloff = 8
 opt.sidescrolloff = 8
-
-opt.signcolumn = "yes"

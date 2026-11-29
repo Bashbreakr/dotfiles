@@ -36,8 +36,10 @@
       extraArgs = "--keep-since 7d --keep 5";
     };
   };
+
   home.sessionVariables = {
     FLAKE = "/home/bashbreakr/.dotfiles";
+    EDITOR = "nvim";
   };
 
   # xdg.configFile."spotify-player/theme.toml".source = 

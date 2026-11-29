@@ -1,5 +1,6 @@
 vim.g.mapleader = " "
+vim.g.localmapleader = " "
 
-require("plugins")
-require("core")
-require("keybinds")
+require("plugins.init")
+require("core.init")
+require("keymaps.init")
