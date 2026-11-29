@@ -38,9 +38,6 @@
   };
 
   home.sessionVariables = {
-    FLAKE = "/home/bashbreakr/.dotfiles";
-    NH_FLAKE = "/home/bashbreakr/.dotfiles";
-    EDITOR = "nvim";
   };
 
   # xdg.configFile."spotify-player/theme.toml".source = 

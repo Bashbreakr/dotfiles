@@ -30,6 +30,9 @@ hl.on("hyprland.start", function()
 end)
 
 hl.env("FLAKE", "/home/bashbreakr/.dotfiles")
+hl.env("NH_FLAKE", "/home/bashbreakr/.dotfiles")
+hl.env("NH_OS_FLAKE", "/home/bashbreakr/.dotfiles")
+hl.env("EDITOR", "nvim")
 
 --####################
 --## LOOK AND FEEL ###
