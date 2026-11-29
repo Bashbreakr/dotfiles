@@ -39,6 +39,7 @@
 
   home.sessionVariables = {
     FLAKE = "/home/bashbreakr/.dotfiles";
+    NH_FLAKE = "/home/bashbreakr/.dotfiles";
     EDITOR = "nvim";
   };
 

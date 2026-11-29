@@ -84,4 +84,5 @@ with pkgs; [
   putty
   tty-clock
   peaclock 
+  keepassxc
 ]
