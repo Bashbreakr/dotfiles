@@ -18,6 +18,11 @@ with pkgs; [
   fastfetch
   kalker
   nh
+  ncdu
+
+  # Networking
+  mtr
+  bandwhich
 
   # Development
   git
