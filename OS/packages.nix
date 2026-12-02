@@ -19,6 +19,7 @@ with pkgs; [
   kalker
   nh
   ncdu
+  bat
 
   # Networking
   mtr
